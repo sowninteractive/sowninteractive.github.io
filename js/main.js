@@ -1,11 +1,14 @@
 // Nav highlight
 var links = document.querySelectorAll('.site-header nav a');
-var io = new IntersectionObserver(function (entries) {
-  entries.forEach(function (e) {
-    if (e.isIntersecting) links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + e.target.id); });
+var navSections = ['work', 'about', 'story', 'contact'].map(function (id) { return document.getElementById(id); }).filter(Boolean);
+function highlightNav() {
+  var y = scrollY + innerHeight * 0.38, current = '';
+  navSections.forEach(function (s) {
+    if (s.getBoundingClientRect().top + scrollY <= y) current = s.id;
   });
-}, { rootMargin: '-40% 0px -55% 0px' });
-document.querySelectorAll('section.block, .hero-scroll').forEach(function (s) { io.observe(s); });
+  if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) current = 'contact';
+  links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
+}
 
 // Growing plant: scroll drives how much of each line is drawn
 var clamp = function (n) { return Math.min(1, Math.max(0, n)); };
@@ -35,12 +38,13 @@ function draw() {
   vi.style.height = (reduced ? 100 : clamp((innerHeight * 0.65 - sr.top) / sr.height) * 100) + '%';
   bar.style.transform = 'scaleX(' + clamp(scrollY / (document.documentElement.scrollHeight - innerHeight)) + ')';
   header.classList.toggle('small', scrollY > 60);
+  highlightNav();
 }
 addEventListener('scroll', function () { requestAnimationFrame(draw); }, { passive: true });
 addEventListener('resize', draw);
 draw();
 if (!reduced) { var t0 = performance.now(); (function tick(t) {
-  var k = clamp((t - t0) / 1600); intro = 0.2 * (1 - Math.pow(1 - k, 3)); draw(); if (k < 1) requestAnimationFrame(tick);
+  var k = clamp((t - t0) / 1600); intro = 0.4 * (1 - Math.pow(1 - k, 3)); draw(); if (k < 1) requestAnimationFrame(tick);
 })(t0); }
 
 // Plant leans gently toward the pointer (desktop only)

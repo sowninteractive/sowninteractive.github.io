@@ -16,160 +16,173 @@
     4. Optional:  "video": "YOUTUBE_VIDEO_ID"  shows a trailer in the detail window.
     5. Leave "image" as "" to show the plant placeholder instead.
 
-  Real links: replace each  "#"  with the full address (https://...).
+  Links use the live addresses below. Source links follow
+  https://github.com/sowninteractive/<id>.
   Keep the commas and quotes exactly as they are. If something
   breaks, a missing comma or quote is almost always the cause.
   Tip: JPG or WebP photos under 300 KB each keep the site fast.
   ============================================================
 */
 window.PROJECTS = {
-  "featured": {
-    "id": "signal-garden",
-    "title": "Signal Garden",
-    "status": "Early access",
-    "meta": "PC",
-    "summary": "A narrative puzzle game about restoring a derelict orbital greenhouse. Rewire plant genetics and decode alien signals to bring it back to life.",
-    "description": [
-      "Placeholder text. You wake aboard an orbital greenhouse that has been silent for decades. Rewire its plants, follow the signals they pick up, and find out who left."
-    ],
-    "image": "",
-    "screenshots": [],
-    "links": [
-      {
-        "label": "Play the demo",
-        "url": "#"
-      },
-      {
-        "label": "Wishlist",
-        "url": "#"
-      }
-    ],
-    "features": [
-      "Genetics puzzles that change how the greenhouse grows",
-      "A story told through the plants themselves",
-      "Roughly 8 hours, with a demo available now"
-    ]
-  },
   "groups": [
     {
       "id": "games",
       "title": "Games",
       "projects": [
         {
-          "id": "root-branch",
-          "title": "Root & Branch",
+          "id": "surfboardcat",
+          "title": "Surfboard Cat",
           "status": "Released",
-          "meta": "PC, Mac, Linux",
-          "summary": "A cozy colony sim where you guide settlers growing a new home in an ancient forest. Deep systems, zero pressure, endless replays.",
+          "meta": "HTML5 · Godot 4.7",
+          "summary": "A cozy, feel-good endless runner: hop urchins, smash jellyfish, dodge gulls, and collect starfish across a shifting pastel sea.",
           "description": [
-            "A cozy colony sim where you guide settlers growing a new home in an ancient forest. Deep systems, zero pressure, endless replays.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "A cozy, feel-good endless runner. Hop over urchins, smash through jellyfish, dodge gulls, and collect starfish across a shifting pastel sea.",
+            "Spend fish to unlock new cats, choose your surfboard, and unlock sparkle trails — with charming pixel art, a gentle retro soundtrack, and chiptune-style sound effects. Runs in your browser on any device. No ads. Just a surfing lil' meow meow.",
+            "Godot 4.7, exported to HTML5. The dash and double jump teach themselves in the first minute - no tutorial needed because the best games are simple to learn and fun to master."
           ],
-          "image": "",
+          "image": "images/projects/surfboardcat.webp",
+          "imageAlt": "Surfboard Cat title screen with the black cat on a surfboard and Endless, Story, Skins, Daily, Zen and Settings buttons",
           "screenshots": [],
           "links": [
             {
-              "label": "View on Steam",
-              "url": "#"
-            },
-            {
-              "label": "Dev log",
-              "url": "#"
+              "label": "Play on itch.io",
+              "url": "https://sowninteractive.itch.io/surfboard-cat"
             }
+          ],
+          "features": [
+            "Dash combos, shields and star magnets",
+            "Daily challenge runs, a Zen mode, and boss fights",
+            "Touch, keyboard and controller input"
           ]
         },
         {
-          "id": "project-mycelium",
-          "title": "Project Mycelium",
-          "status": "Prototype",
-          "meta": "Browser",
-          "summary": "An experimental multiplayer game about fungal networks and shared consciousness, now in closed alpha with community testers.",
+          "id": "churchdecorator",
+          "title": "Church Decorator",
+          "status": "Released",
+          "meta": "HTML5 · Simulation",
+          "summary": "A cozy, stress-free interior design sandbox: customize every corner of a sacred space, from towering architectural styles to the gentle flicker of lighting.",
           "description": [
-            "An experimental multiplayer game about fungal networks and shared consciousness, now in closed alpha with community testers.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "Design a sanctuary of your own. Church Decorator is a cozy, stress-free interior design sandbox where you can customize every corner of a sacred space — from towering architectural styles to the gentle flicker of lighting.",
+            "Tons of customization: floors, ceiling, glass, lighting, and more."
           ],
-          "image": "",
+          "image": "images/projects/churchdecorator.webp",
+          "imageAlt": "Church Decorator scene showing a warmly lit sanctuary with stained glass, candles and wooden pews",
           "screenshots": [],
           "links": [
             {
-              "label": "Join the alpha",
-              "url": "#"
+              "label": "Play on itch.io",
+              "url": "https://sowninteractive.itch.io/church-decorator"
             }
+          ],
+          "features": [
+            "Floors, ceiling, glass, lighting, and more",
+            "Towering architectural styles",
+            "Cozy, stress-free interior design sandbox"
           ]
         }
       ]
     },
     {
       "id": "software",
-      "title": "Software",
+      "title": "Applications",
       "projects": [
         {
-          "id": "sprout",
-          "title": "Sprout",
-          "status": "v2.1.0",
-          "meta": "Windows, macOS, Linux",
-          "summary": "A lightweight game jam framework that stays out of your way. Hot reload, scene management, and a plugin system you only notice when you need it.",
+          "id": "chiptunemaker",
+          "title": "Chiptune Maker",
+          "status": "Live",
+          "meta": "Web app · Vanilla JS",
+          "summary": "Make retro music in the browser by clicking squares. The grid is constrained to the key and chord, so it sounds right before you know what you're doing.",
           "description": [
-            "A lightweight game jam framework that stays out of your way. Hot reload, scene management, and a plugin system you only notice when you need it.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "Make retro music in the browser by clicking squares. The grid is constrained to the key and the chord, so it sounds right before you know what you're doing.",
+            "Every note you can place fits the current chord, so the worst case is boring rather than broken. Change the chord and the available notes change with it.",
+            "Built with vanilla JavaScript and the Web Audio API — a single file with no dependencies and no build step."
           ],
-          "image": "",
+          "image": "images/projects/chiptunemaker.webp",
+          "imageAlt": "Chiptune Maker editor showing section A chords and the Lead and Harmony note grids",
           "screenshots": [],
           "links": [
             {
-              "label": "Download free",
-              "url": "#"
+              "label": "Open app",
+              "url": "https://sowninteractive.github.io/chiptunemaker/"
             },
             {
-              "label": "GitHub",
-              "url": "#"
+              "label": "Source",
+              "url": "https://github.com/sowninteractive/chiptunemaker"
             }
+          ],
+          "features": [
+            "Pick a mood, then press play and edit live",
+            "Sixteen-bar sections with lead, harmony, bass and drum lanes",
+            "One chord per bar; squares that fit the chord are marked",
+            "Echo, tone, evolve and swing, all adjustable",
+            "Chain sections into a song with a one-time intro, then export the loop"
           ]
         },
         {
-          "id": "tendril",
-          "title": "Tendril",
-          "status": "v1.4.0",
-          "meta": "Web, CLI",
-          "summary": "Version control for creative assets. Visual diffs for images, branches for design iterations, and a clean fit with your Git workflow.",
+          "id": "sownframes",
+          "title": "Sown Frames",
+          "status": "Live",
+          "meta": "Web app · Canvas",
+          "summary": "Turn a still photo into a subtle looping video: paint where things should move, set the amount, and export MP4 or WebM — all in your browser.",
           "description": [
-            "Version control for creative assets. Visual diffs for images, branches for design iterations, and a clean fit with your Git workflow.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "Turn a still photo into a subtle looping video. Paint where things should move, set the amount, and export MP4 and WebM — with text and logo overlays baked into the export.",
+            "Your photos never leave the browser: no upload, no account, no watermark. Everything runs client-side, and the file is only ever read by your own browser tab.",
+            "Built with vanilla JavaScript, Canvas, and the browser's media recording APIs — no dependencies and no build step. Needs a browser with MediaRecorder and Canvas capture (Chrome, Edge and Firefox; older Safari may fail on export)."
           ],
-          "image": "",
+          "image": "images/projects/sownframes.webp",
+          "imageAlt": "Sown Frames editor with the Sown Interactive logo in the preview and mood, amount and speed controls",
           "screenshots": [],
           "links": [
             {
-              "label": "Start free trial",
-              "url": "#"
+              "label": "Open app",
+              "url": "https://sowninteractive.github.io/sownframes/"
             },
             {
-              "label": "Docs",
-              "url": "#"
+              "label": "Source",
+              "url": "https://github.com/sowninteractive/sownframes"
             }
+          ],
+          "features": [
+            "Mixable motion presets, each with its own amount and speed",
+            "A brush for painting exactly where movement happens, and where it doesn't",
+            "Text and logo overlays baked into the export",
+            "Crop and framing controls",
+            "MP4, WebM and poster image, plus a ready-made embed snippet",
+            "Optional GIF at a chosen width"
           ]
         },
         {
-          "id": "germinate",
-          "title": "Germinate",
-          "status": "Public beta",
-          "meta": "VS Code, Web",
-          "summary": "An AI-assisted tool that turns messy notes into living design specs, linking code, art, and decisions so nothing gets lost.",
+          "id": "keystoneplanner",
+          "title": "Keystone Planner",
+          "status": "Live",
+          "meta": "Web app · PWA",
+          "summary": "The stone that holds the arch: break a goal into steps, pin three for today, and run a focus timer against them — with a reference library of scripture, philosophy and parables beside it.",
           "description": [
-            "An AI-assisted tool that turns messy notes into living design specs, linking code, art, and decisions so nothing gets lost.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "The stone that holds the arch. Break a goal into steps, pin three for today, run a timer against them — with a reference library of scripture, philosophy and parables beside it.",
+            "A client-side, zero-dependency personal dashboard: Daily Focus, a calendar, a reflection notepad, an ambient noise generator, a saved-media hub and a Shrine for favourites. Everything is stored in your browser's localStorage — no account, no server, no telemetry. Export a JSON backup regularly, since clearing site data erases everything.",
+            "Built with vanilla JavaScript, a service worker and a web manifest — no dependencies and no build step. Installs as a PWA and works offline; an Android build is available as a WebView wrapper."
           ],
-          "image": "",
+          "image": "images/projects/keystoneplanner.webp",
+          "imageAlt": "Keystone Planner dashboard with the Focus Dashboard sidebar, Daily Focus slots, Focus Timer and Goal Engine",
           "screenshots": [],
           "links": [
             {
-              "label": "Request access",
-              "url": "#"
+              "label": "Open app",
+              "url": "https://sowninteractive.github.io/keystoneplanner/"
             },
             {
-              "label": "Learn more",
-              "url": "#"
+              "label": "Source",
+              "url": "https://github.com/sowninteractive/keystoneplanner"
             }
+          ],
+          "features": [
+            "Name a goal, write why it matters, break it into sub-steps",
+            "Pin up to three steps to Daily Focus",
+            "A focus timer per step, with streaks, stats and a calendar",
+            "Favourite any quote, verse or parable into one place",
+            "End-of-day review and a reflection notepad",
+            "Ambient noise generator and a saved-media hub",
+            "Installs as a PWA and works offline"
           ]
         }
       ]
@@ -179,135 +192,100 @@ window.PROJECTS = {
       "title": "Websites",
       "projects": [
         {
-          "id": "meadowlark-coffee",
-          "title": "Meadowlark Coffee",
+          "id": "shroudofturin",
+          "title": "Shroud of Turin",
           "status": "Live",
-          "meta": "Storefront",
-          "summary": "Placeholder text. A fast, friendly online shop for a small roaster, with subscriptions, a simple menu and an easy-to-edit blog.",
+          "meta": "Website · React · TypeScript",
+          "summary": "A compendium of 33 lines of evidence drawn from published scientific studies and historical sources, spanning optics, forensic pathology, laser physics, genomics, archaeology and historical custody.",
           "description": [
-            "Placeholder text. A fast, friendly online shop for a small roaster, with subscriptions, a simple menu and an easy-to-edit blog.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "An empirical evidence compendium on the Shroud of Turin: 33 lines of evidence drawn from published scientific studies and historical sources, spanning optics, forensic pathology, laser physics, genomics, archaeology, and historical custody.",
+            "Each entry links to its original papers or primary sources, with related studies on every card. Scholarly context notes cover contested findings, including challenges to and defenses of the 1988 radiocarbon dating, and scripture references are integrated throughout.",
+            "Built with React 19, TypeScript, Vite, Tailwind CSS, React Router and Radix UI components."
           ],
-          "image": "",
+          "image": "images/projects/shroudofturin.webp",
+          "imageAlt": "Shroud of Turin homepage with the headline The Silent Witness to the Miracle of the Resurrection and four evidence stat cards",
           "screenshots": [],
           "links": [
             {
               "label": "Visit site",
-              "url": "#"
+              "url": "https://sowninteractive.github.io/shroudofturin/"
             },
             {
-              "label": "Case study",
-              "url": "#"
+              "label": "Source",
+              "url": "https://github.com/sowninteractive/shroudofturin"
             }
+          ],
+          "features": [
+            "33 evidence points organized into 6 thematic categories",
+            "Search and filter across evidence, forensics, sources and scripture",
+            "Source attribution linking to original papers and primary sources",
+            "Scholarly context notes on contested findings",
+            "Responsive design for mobile, tablet and desktop"
           ]
         },
         {
-          "id": "northfield-trail-club",
-          "title": "Northfield Trail Club",
+          "id": "libraryofreason",
+          "title": "Library of Reason",
           "status": "Live",
-          "meta": "Community",
-          "summary": "Placeholder text. A members' hub for a local hiking club: route maps, event sign-ups and a gallery that volunteers can update themselves.",
+          "meta": "Website · Vanilla JS",
+          "summary": "An introduction to libertarian ethics that argues with itself — every case paired with its strongest objection, every claim sourced.",
           "description": [
-            "Placeholder text. A members' hub for a local hiking club: route maps, event sign-ups and a gallery that volunteers can update themselves.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "An introduction to libertarian ethics that argues with itself — every case paired with its strongest objection, every claim sourced. Non-aggression, self-ownership and UPB are explained plainly, then critiqued by named reviewers.",
+            "Includes three live debates with the best case on both sides, an economics section with the actual studies attached, a peaceful parenting guide with age brackets and scripts, key figures, a glossary, a fifteen-question quiz, further reading, and search across the whole library.",
+            "Built with vanilla JavaScript, HTML and CSS — no dependencies and no build step. An independent project, not affiliated with Freedomain Radio."
           ],
-          "image": "",
+          "image": "images/projects/libraryofreason.webp",
+          "imageAlt": "Library of Reason homepage with the Reflections on Liberty headline, Start Reading and Test Yourself buttons, and the Introduction section",
           "screenshots": [],
           "links": [
             {
               "label": "Visit site",
-              "url": "#"
+              "url": "https://sowninteractive.github.io/libraryofreason/"
             },
             {
-              "label": "Case study",
-              "url": "#"
+              "label": "Source",
+              "url": "https://github.com/sowninteractive/libraryofreason"
             }
+          ],
+          "features": [
+            "Non-aggression, self-ownership and UPB explained plainly, then critiqued by named reviewers",
+            "Three live debates with the best case on both sides",
+            "Economics section with the actual studies attached",
+            "Peaceful parenting guide with age brackets and scripts",
+            "Key figures, glossary, fifteen-question quiz and further reading",
+            "Search across the whole library"
           ]
         },
         {
-          "id": "kiln-co-ceramics",
-          "title": "Kiln & Co. Ceramics",
+          "id": "thecalmtarget",
+          "title": "The Calm Target",
           "status": "Live",
-          "meta": "Portfolio",
-          "summary": "Placeholder text. A calm portfolio and shop for a ceramics studio, built around large photography and a checkout that stays out of the way.",
+          "meta": "Website · Vanilla JS",
+          "summary": "A survival guide for a hard season: Stoic discipline, CBT tools, Zen attention and Catholic practice, in seven parts — each ending in one small thing to do.",
           "description": [
-            "Placeholder text. A calm portfolio and shop for a ceramics studio, built around large photography and a checkout that stays out of the way.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
+            "A survival guide for a hard season. Stoic discipline, CBT tools, Zen attention and Catholic practice, in seven parts — each ending in one small thing to do. It does not try to settle what is happening or why; it offers what works either way: a mind that can bear it, a day with order in it, and a faith that holds.",
+            "Built to be read one section a day, not in one sitting. The breathing exercise and the Daily Rule are reachable from the top so a reader in a bad moment doesn't have to navigate. Free, no account, no tracking.",
+            "Built with HTML, CSS and vanilla JavaScript — no dependencies and no build step. This guide offers philosophy and spiritual companionship; it is not medical advice and does not replace a doctor or priest."
           ],
-          "image": "",
+          "image": "images/projects/thecalmtarget.webp",
+          "imageAlt": "The Calm Target homepage with the title, Philosophy as the antidote, intro text and Start here button",
           "screenshots": [],
           "links": [
             {
               "label": "Visit site",
-              "url": "#"
+              "url": "https://sowninteractive.github.io/thecalmtarget/"
             },
             {
-              "label": "Case study",
-              "url": "#"
+              "label": "Source",
+              "url": "https://github.com/sowninteractive/thecalmtarget"
             }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "videos",
-      "title": "Videos",
-      "projects": [
-        {
-          "id": "seed-to-ship",
-          "title": "Seed to Ship",
-          "status": "12 episodes",
-          "meta": "Every two weeks",
-          "summary": "Our flagship devlog. Follow a game from paper prototype to release across design, code, art, and production.",
-          "description": [
-            "Our flagship devlog. Follow a game from paper prototype to release across design, code, art, and production.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
           ],
-          "image": "",
-          "screenshots": [],
-          "links": [
-            {
-              "label": "Watch series",
-              "url": "#"
-            }
-          ]
-        },
-        {
-          "id": "tool-time",
-          "title": "Tool Time",
-          "status": "24 episodes",
-          "meta": "Monthly",
-          "summary": "Short tutorials on the tools and workflows we use every day. Techniques you can adopt today, with no framework lock-in.",
-          "description": [
-            "Short tutorials on the tools and workflows we use every day. Techniques you can adopt today, with no framework lock-in.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
-          ],
-          "image": "",
-          "screenshots": [],
-          "links": [
-            {
-              "label": "Watch series",
-              "url": "#"
-            }
-          ]
-        },
-        {
-          "id": "postmortems",
-          "title": "Postmortems",
-          "status": "4 episodes",
-          "meta": "After each release",
-          "summary": "Candid retrospectives on shipped projects: what worked, what didn't, and what we'll change next time.",
-          "description": [
-            "Candid retrospectives on shipped projects: what worked, what didn't, and what we'll change next time.",
-            "Placeholder text. More detail goes here: what it is, who it is for, and what comes next."
-          ],
-          "image": "",
-          "screenshots": [],
-          "links": [
-            {
-              "label": "Watch series",
-              "url": "#"
-            }
+          "features": [
+            "Seven parts: foundation, Stoic discipline, CBT tools, presence, Catholic wisdom, living well, living it out",
+            "One practice per section, sized for a bad day",
+            "Printable tool cards: one-page brief, thought record, evening journal, pocket card, prayer card, good-life list",
+            "A daily rule that fits on three lines",
+            "Guidance on when to see a doctor, a therapist or a priest"
           ]
         }
       ]

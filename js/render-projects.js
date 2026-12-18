@@ -31,7 +31,7 @@
   }
   function card(p) {
     P[p.id] = p;
-    return '<article class="item">' + pic(p.image, p.imageAlt || p.title, 'cover') +
+    return '<article class="item"><div class="cover-wrap">' + pic(p.image, p.imageAlt || p.title, 'cover') + '</div>' +
       '<div class="item-head"><h3>' + esc(p.title) + '</h3><span class="status">' + esc(p.status) + '</span></div><p>' + esc(p.summary) + '</p>' +
       '<div class="links"><button class="btn btn-primary" data-project="' + esc(p.id) + '">View details</button><span class="platform">' + esc(p.meta) + '</span></div></article>';
   }
@@ -45,7 +45,7 @@
   function gallery(p) {
     var list = shots(p);
     if (!list.length) return '<div class="gallery"><div class="main">' + pic('', '', 'bigshot') + '</div></div>';
-    var h = '<div class="gallery"><button type="button" class="main" data-open="0" aria-label="View larger"><img class="bigshot" src="' + esc(list[0]) + '" alt="' + esc(p.title) + ' screenshot 1"><span class="zoom">' + EXPAND + '</span></button>';
+    var h = '<div class="gallery"><button type="button" class="main" data-open="0" aria-label="View larger"><img class="bigshot" src="' + esc(list[0]) + '" alt="' + esc(p.imageAlt || (p.title + ' screenshot 1')) + '"><span class="zoom">' + EXPAND + '</span></button>';
     if (list.length > 1) h += '<div class="thumbs">' + list.map(function (src, i) {
       return '<button type="button" class="' + (i ? '' : 'on') + '" data-thumb="' + i + '" aria-label="Show image ' + (i + 1) + '"><img src="' + esc(src) + '" alt="" loading="lazy"></button>';
     }).join('') + '</div>';
