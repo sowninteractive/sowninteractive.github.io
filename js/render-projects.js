@@ -14,7 +14,7 @@
   };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function pic(src, alt, cls) {
-    return src ? '<img class="' + cls + '" src="' + esc(src) + '" alt="' + esc(alt) + '" loading="lazy">'
+    return src ? '<img class="' + cls + '" src="' + esc(src) + '" alt="' + esc(alt) + '" width="1600" height="1000" loading="lazy" decoding="async">'
                : '<div class="' + cls + ' ph" aria-hidden="true">' + SPROUT + '</div>';
   }
   function links(list) {
