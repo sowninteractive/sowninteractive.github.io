@@ -11,6 +11,7 @@
     1. Put the image file in the  images/projects/  folder.
     2. Set  "image"  to its path, e.g.  "images/projects/root-and-branch-cover.jpg"
        (card picture; use landscape 16:10, about 1600 x 1000 px).
+       Also set  "imageAlt"  to a short description of what the picture shows.
     3. Add screenshots to the list, e.g.
        "screenshots": ["images/projects/rb-1.jpg", "images/projects/rb-2.jpg"]
     4. Optional:  "video": "YOUTUBE_VIDEO_ID"  shows a trailer in the detail window.
