@@ -1,7 +1,48 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://sowninteractive.github.io/</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-19</lastmod>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/surfboardcat.webp</image:loc>
+      <image:title>Surfboard Cat</image:title>
+      <image:caption>Surfboard Cat title screen with the black cat on a surfboard and Endless, Story, Skins, Daily, Zen and Settings buttons</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/churchdecorator.webp</image:loc>
+      <image:title>Church Decorator</image:title>
+      <image:caption>Church Decorator scene showing a warmly lit sanctuary with stained glass, candles and wooden pews</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/chiptunemaker.webp</image:loc>
+      <image:title>Chiptune Maker</image:title>
+      <image:caption>Chiptune Maker editor showing section A chords and the Lead and Harmony note grids</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/sownframes.webp</image:loc>
+      <image:title>Sown Frames</image:title>
+      <image:caption>Sown Frames editor with the Sown Interactive logo in the preview and mood, amount and speed controls</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/keystoneplanner.webp</image:loc>
+      <image:title>Keystone Planner</image:title>
+      <image:caption>Keystone Planner dashboard with the Focus Dashboard sidebar, Daily Focus slots, Focus Timer and Goal Engine</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/shroudofturin.webp</image:loc>
+      <image:title>Shroud of Turin</image:title>
+      <image:caption>Shroud of Turin homepage with the headline The Silent Witness to the Miracle of the Resurrection and four evidence stat cards</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/libraryofreason.webp</image:loc>
+      <image:title>Library of Reason</image:title>
+      <image:caption>Library of Reason homepage with the Reflections on Liberty headline, Start Reading and Test Yourself buttons, and the Introduction section</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://sowninteractive.github.io/images/projects/thecalmtarget.webp</image:loc>
+      <image:title>The Calm Target</image:title>
+      <image:caption>The Calm Target homepage with the title, Philosophy as the antidote, intro text and Start here button</image:caption>
+    </image:image>
   </url>
 </urlset>
